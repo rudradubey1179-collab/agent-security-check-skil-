@@ -1,0 +1,39 @@
+name: New Security Rule Proposal
+description: Propose a new high-signal rule for scripts/security-check.mjs
+title: "[Rule]: "
+labels: ["rule", "enhancement"]
+body:
+  - type: input
+    id: rule_id
+    attributes:
+      label: Proposed Rule ID & Severity
+      placeholder: "e.g. SEC-SSRF-002 (high)"
+    validations:
+      required: true
+  - type: input
+    id: mapping
+    attributes:
+      label: CWE / OWASP Mapping
+      placeholder: "e.g. CWE-918 / A10:2021"
+    validations:
+      required: true
+  - type: textarea
+    id: vulnerable_example
+    attributes:
+      label: Minimal Vulnerable Example (synthetic only)
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: safe_example
+    attributes:
+      label: Minimal Hardened Example (must NOT trigger)
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: rationale
+    attributes:
+      label: Attack Scenario & Remediation Guidance
+    validations:
+      required: true

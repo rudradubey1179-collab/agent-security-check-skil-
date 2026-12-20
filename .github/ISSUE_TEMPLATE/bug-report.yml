@@ -1,0 +1,25 @@
+name: Bug Report
+description: Report a false positive, false negative, or script defect
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: node_version
+    attributes:
+      label: Node.js Version & OS
+      placeholder: "e.g. Node v22.x / Windows 11"
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Reproduction Steps / Minimal Snippet (redact all secrets)
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs. Actual Behavior
+    validations:
+      required: true
